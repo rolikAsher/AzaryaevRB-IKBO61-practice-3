@@ -1,0 +1,22 @@
+- op: load_const
+  A: 58
+  B: 713
+  C: 266
+
+- op: read_mem
+  A: 114
+  B: 870
+  C: 94
+
+- op: write_mem
+  A: 18
+  B: 167
+  C: 796
+  D: 84
+
+- op: geq
+  A: 17
+  B: 547
+  C: 86
+  D: 817
+
